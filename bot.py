@@ -4,7 +4,7 @@ token = os.environ['DISCORD_TOKEN']
 friend = int(os.environ['FRIEND_ID'])
 gkey = os.environ['GEMINI_KEY']
 
-bot = discord.Client()
+bot = discord.Client(intents=discord.Intents.default())
 
 @bot.event
 async def on_ready():
